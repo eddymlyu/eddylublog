@@ -160,6 +160,41 @@
 
 <article class="post-entry"> 
   <header class="entry-header">
+    <h2 class="entry-hint-parent">搭建 Hugo 个人网站｜PaperMod 主题
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>前言 谈不上个人品牌的打造，也谈不上被动收入的项目，但我的确是受到近几年的FIRE运动浪潮和创作者经济的影响，不断的捏造这个个人博客的小泥人，不断的重新思考如果我做一个自己的网站，对自己和他人能有什么积极的意义。
+想到就去做，做事情我喜欢start small。执行的过程中，现实这只手会慢慢推动你去往另外一个地方。况且，输出文字帮助我mental clarity，减压不少，单单是这一点，就已经是写作的动力了；而如果还能结交到同好两三，更是我的荣幸。
+因为工作的原因一开始用wordpress建站，YouTube的算法把我带到林猫先生的频道，又开启了一扇门…经过疫情的催化，以及区块链技术的萌芽，更让我相信辛苦工作之余，必须抽出时间skin in the game，做一些更个人化、去中心化的项目以此反脆弱，给这个世界留下一点微不足道的声音，而通过做个人网站，这个声音可以很自由，很独立。
+所以，why Hugo?
+速度超快，之前的wordpress我习惯把主机架设在国外，国内用户访问速度受限；而Hugo是html静态网站不涉及后台运行； 维护简单，不存在wordpress整天在更新插件； 主题极简，例如目前使用的PaperMod，非常纯粹； 几乎免费，除了购买域名，搭建Hugo网站的服务如Github和Netlify都是免费的。 建站 环境建设 由于我使用的是Mac，以下的操作适用于macOS。
+安装Homebrew。
+/bin/bash -c &#34;$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)&#34; 需要注意的是如上code可能会被更新，请根据最新的安装代码执行；另，如果安装极度缓慢，可以执行如下国内镜像源备选（我就是执行第一个镜像源成功）。
+/bin/zsh -c &#34;$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)&#34; 可以通过如下检查版本验证Homebrew是否安装成功。
+brew -v
+安装git。
+brew install git
+可以通过如下检查版本验证git是否安装成功。
+git -v
+安装hugo。
+brew install hugo
+建立网站 可以选择你的网站资料所存放位置，比如文稿Documents，则先进入Documents。
+cd Documents
+例如新建一个名为demo-blog的网站；配置成Yaml是可选项，系统默认是Toml，选择成Yaml是因为语言比较简单（听说啦）；常见的语言有Yaml，Toml和Json。
+hugo new site demo-blog -f -yml
+网站建立成功，则在文件夹生成如下文件
+├── archetypes # 存放front matter ├── assets ├── content # 存放网页的Markdown文件 ├── data # 存放数据文件，通常是json/yaml/toml 文件 ├── layouts # 存放HTML模板 ├── static # 存放静态文件比如图片img，会被复制到public目录下 ├── themes # 存放现有的主题模板 └── config.yml # 全局配置文件 安装主题 进入刚创建好的文件地址中（已进入Documents）。
+...</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2023-02-21 14:08:56 +0800 CST'>February 21, 2023</span></footer>
+  <a class="entry-link" aria-label="post link to 搭建 Hugo 个人网站｜PaperMod 主题" href="http://localhost:1313/posts/hugo/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
     <h2 class="entry-hint-parent">春节我在山姆会员店买了10000元
     </h2>
   </header>
@@ -391,32 +426,6 @@ Solana链上的DeGods项目讲挪去以太坊 原来NFT还可以转链的啊？�
 
 <span title='2022-12-28 14:08:56 +0800 CST'>December 28, 2022</span></footer>
   <a class="entry-link" aria-label="post link to 从业电控板行业四年，但我讨厌加入电控功能的小家电" href="http://localhost:1313/posts/hatecontrolboard/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">我到底喜不喜欢古着
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>
-苦等三个月的木村包终于到货了，我急忙取完包裹在车后箱把包从快递箱里拽出来，直接上身背去上班。然后，在第二天我还是把它给退了…
-木村包真的很好，但是我背起来真的一点都不像木村拓哉。退掉这个期待已久的包包倒也不是因为如此，而是实用性很弱。只有一个大格子收纳空间，取放一些小物件很不方便；而且用料过好，所以感觉非常涩非常沉重…发现自己越来越注重机能性，不是说要玩古着的吗？玩个屌古着。
-大学那会儿非常喜欢Levis牛仔裤，我的第一条501竟然是每个月收集一些零钱，然后集满899元去专柜买的（还买大了，买的W34），进而接触到日本化的美式复古，也就是阿美咔叽。然而毕竟是小众高端路线，那时钱包羞涩，也买不了啥。但是现在能买倒也没那么着迷了。
-古着主要三个代表：牛仔，皮具和银饰。
-自从接触到极简主义之后，我觉得衣橱里收藏的那些牛仔裤简直愚蠢 — 所以我把不能穿的都扔了！然后再也不迷恋牛仔裤了，进而不幻想拥有其他高级的衣物，而是穿的舒服就好，这也是为什么到了夏天我有一样的10件优衣库T恤也不在乎别人如何看我。高端牛仔距离我最近的一次是在2016年的冬天在台北，我差一点就入了一件LVC，我忘了没买它的理由，因为那个冬天满是其他甜蜜的回忆。
-我喜欢Redmoon，因为使用了1年我买的第一个红月钥匙包后觉得非常之满意，不仅很实用，而且很有滋味。根据人的劣根性，马上就会再找这个品牌有没有其他好用的东西，所以再入手二三，然后真的就是还好，为了用而用，不然就是放着吃灰，非常违背我极简的lifestyle。
-但我很愿意尝试新东西，戴着Arizona Freedom的羽毛银饰让我觉得有点特别，我发现其他人第一眼会用余光扫一下我的链子0.5秒，然后气氛会尴尬个0.5秒，但是真的有点特别，虽然我老婆并不这么想。还有大热的工装、军装和户外…价格倒是其次，重点是对你用处有多大？
-顺便看了下羽毛的寓意 — 为鹰带来勇气和幸运。
-Spend money where you spend the most time.
-尤其接触了区块链之后，除了现实世界的物品，我的极简主义还涵盖了digital的东西 — 我开始在意永恒♾️这件事，比如NFT在区块链上就是永恒的，并且是去中心化的，没人可以删除他。我觉得这件事太美妙了，害我时不时思考现实生活中哪些东西对我而言是真正重要的，以至于我做了这个出行/逃跑清单。
-我不喜欢古着，我只喜欢对我产生价值的物品，如果刚好那个东西是古着，那我就是刚好喜欢到那件古着而已。
-</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2022-12-23 14:08:56 +0800 CST'>December 23, 2022</span></footer>
-  <a class="entry-link" aria-label="post link to 我到底喜不喜欢古着" href="http://localhost:1313/posts/vintage/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">

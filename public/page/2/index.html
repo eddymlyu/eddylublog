@@ -160,6 +160,25 @@
 
 <article class="post-entry"> 
   <header class="entry-header">
+    <h2 class="entry-hint-parent">博客评论系统 Cusdis
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Hugo 里加一段 HTML，在你的文章模板里（通常是）：
+layouts/_default/single.html 在文章底部加：
+&lt;div id=&#34;cusdis_thread&#34; data-host=&#34;https://cusdis.com&#34; data-app-id=&#34;你的APP_ID&#34; data-page-id=&#34;{{ .RelPermalink }}&#34; data-page-url=&#34;{{ .Permalink }}&#34; data-page-title=&#34;{{ .Title }}&#34; &gt;&lt;/div&gt; &lt;script async defer src=&#34;https://cusdis.com/js/cusdis.es.js&#34;&gt;&lt;/script&gt; 碰到的问题是，comment 系统太挤，Cusdis 是 iframe，默认很矮，需要手动拉才能看到完整评论。
+要做的只有一件事。
+在「h4」上面，加一段「style」，height 你可以根据需求自己调整。
+&lt;div style=&#34;margin: 50px 0;&#34;&gt; &lt;style&gt; #cusdis_thread iframe { width: 100%; height: 800px; border: none; } &lt;/style&gt; &lt;h4&gt;Comments:&lt;/h4&gt; &lt;div id=&#34;cusdis_thread&#34; data-host=&#34;https://cusdis.com&#34; data-app-id=&#34;b9de8ab5-52d3-45b6-8ad4-b7f4c7f4939b&#34; data-page-id=&#34;{{ .File.UniqueID }}&#34; data-page-url=&#34;{{ .Permalink }}&#34; data-page-title=&#34;{{ .Title }}&#34;&gt; &lt;/div&gt; &lt;script async defer src=&#34;https://cusdis.com/js/cusdis.es.js&#34;&gt;&lt;/script&gt; &lt;/div&gt; </p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-03-24 09:10:56 +0800 CST'>March 24, 2026</span></footer>
+  <a class="entry-link" aria-label="post link to 博客评论系统 Cusdis" href="http://localhost:1313/posts/cusdis/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
     <h2 class="entry-hint-parent">VPS &#43; Tailscale 搭建 VPN
     </h2>
   </header>
@@ -414,26 +433,6 @@ Life can be extremely fickle.
 
 <span title='2025-08-21 14:08:56 +0800 CST'>August 21, 2025</span></footer>
   <a class="entry-link" aria-label="post link to Die with Zero Book notes" href="http://localhost:1313/posts/diewithzero/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">一周吃 30 种植物性食物 be like...
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>
-07/15 - 07/22 记录食物种类 30 种。
-土豆，洋葱，纳豆，地瓜，糙米饭，青椒，姜片，紫菜，豆皮，麦片，番茄，上海青，木耳，包菜，胡萝卜，杏鲍菇，藕片，小白菜，白芝麻，菜花，四季豆，芹菜，玉米，白萝卜，蓝莓，苹果，水蜜桃，胡桃，红椒，柚子。
-过去的一周，几乎都在香港度过，出差旅程中，本想先达到营养师推介的 20 种植物性食物，但不料达成 30 种这么轻松。下一周应该不会记录了，怕进步太快。
-我坐在香港机场地板上码下这段文字，未来的 5 天里，呆在马尼拉，预计还有常见植物性食物还会有：三色藜麦，黄豆，鹰嘴豆，黄瓜，花椰菜，奇亚籽，车前粉，亚麻籽粉…不写了，怕太强。
-配图和主题没什么关系…出差途中，难免要吃一些主流食物；只不过看见餐点，有意识的限制猪肉，极度限制牛肉的摄入。肠道健康就靠你了。
-</p>
-  </div>
-  <footer class="entry-footer">
-
-<span title='2025-07-22 14:08:56 +0800 CST'>July 22, 2025</span></footer>
-  <a class="entry-link" aria-label="post link to 一周吃 30 种植物性食物 be like..." href="http://localhost:1313/posts/plantbaseddiet/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">

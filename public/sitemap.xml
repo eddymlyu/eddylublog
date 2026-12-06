@@ -2,20 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/categories/book-notes/</loc>
-    <lastmod>2026-08-23T23:00:00+08:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/categories/</loc>
-    <lastmod>2026-08-23T23:00:00+08:00</lastmod>
+    <lastmod>2026-10-03T14:08:56+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-08-23T23:00:00+08:00</lastmod>
+    <lastmod>2026-10-03T14:08:56+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/doenjangjjigae07/</loc>
+    <lastmod>2026-10-03T14:08:56+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/lifestyle/</loc>
+    <lastmod>2026-10-03T14:08:56+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-08-23T23:00:00+08:00</lastmod>
+    <lastmod>2026-10-03T14:08:56+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-08-23T23:00:00+08:00</lastmod>
+    <lastmod>2026-10-03T14:08:56+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/%E5%A4%A7%E9%85%B1%E6%B1%A4%E4%B8%8D%E6%98%AF%E9%B8%A1%E6%B1%A4/</loc>
+    <lastmod>2026-10-03T14:08:56+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/startsafe/</loc>
+    <lastmod>2026-10-02T14:08:56+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/book/</loc>
+    <lastmod>2026-10-02T14:08:56+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/categories/book-notes/</loc>
+    <lastmod>2026-10-02T14:08:56+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/reading/</loc>
+    <lastmod>2026-10-02T14:08:56+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/%E5%88%9B%E4%B8%9A/</loc>
+    <lastmod>2026-10-02T14:08:56+08:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/%E8%AF%BB%E4%B9%A6/</loc>
+    <lastmod>2026-10-02T14:08:56+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/work/</loc>
     <lastmod>2026-08-23T23:00:00+08:00</lastmod>
@@ -34,12 +58,6 @@
   </url><url>
     <loc>http://localhost:1313/tags/%E8%87%AA%E5%AA%92%E4%BD%93/</loc>
     <lastmod>2026-08-23T23:00:00+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/book/</loc>
-    <lastmod>2026-07-19T09:00:00+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/reading/</loc>
-    <lastmod>2026-07-19T09:00:00+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/wellness/</loc>
     <lastmod>2026-07-19T09:00:00+08:00</lastmod>
@@ -68,13 +86,7 @@
     <loc>http://localhost:1313/posts/emyth/</loc>
     <lastmod>2026-06-01T23:00:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/%E5%88%9B%E4%B8%9A/</loc>
-    <lastmod>2026-06-01T23:00:00+08:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/posts/5seamilesaway/</loc>
-    <lastmod>2026-05-03T14:08:56+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/categories/lifestyle/</loc>
     <lastmod>2026-05-03T14:08:56+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/%E8%87%AA%E7%94%B1/</loc>
@@ -125,9 +137,6 @@
     <loc>http://localhost:1313/posts/doenjangjjigae06/</loc>
     <lastmod>2026-02-06T14:08:56+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/%E5%A4%A7%E9%85%B1%E6%B1%A4%E4%B8%8D%E6%98%AF%E9%B8%A1%E6%B1%A4/</loc>
-    <lastmod>2026-02-06T14:08:56+08:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/tags/health/</loc>
     <lastmod>2026-02-03T09:00:00+08:00</lastmod>
   </url><url>
@@ -164,9 +173,6 @@
     <loc>http://localhost:1313/posts/skininthegame/</loc>
     <lastmod>2025-09-14T14:08:56+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/%E8%AF%BB%E4%B9%A6/</loc>
-    <lastmod>2025-09-14T14:08:56+08:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/posts/doenjangjjigae05/</loc>
     <lastmod>2025-09-09T14:08:56+08:00</lastmod>
   </url><url>
@@ -194,10 +200,10 @@
     <loc>http://localhost:1313/posts/thediaryofaceo/</loc>
     <lastmod>2025-04-01T09:00:00+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/etf/</loc>
+    <loc>http://localhost:1313/posts/doenjangjjigae04/</loc>
     <lastmod>2025-03-29T14:08:56+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/doenjangjjigae04/</loc>
+    <loc>http://localhost:1313/tags/etf/</loc>
     <lastmod>2025-03-29T14:08:56+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/millionaireteacher/</loc>
@@ -219,9 +225,6 @@
     <lastmod>2025-02-05T14:08:56+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/dca/</loc>
-    <lastmod>2025-02-04T14:08:56+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/etf/</loc>
     <lastmod>2025-02-04T14:08:56+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/justkeepbuying/</loc>
@@ -625,12 +628,6 @@
   </url><url>
     <loc>http://localhost:1313/sbfgenius/</loc>
     <lastmod>2022-11-16T14:08:56+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/crypto/</loc>
-    <lastmod>2022-11-09T14:08:56+08:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/solana/</loc>
-    <lastmod>2022-11-09T14:08:56+08:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/web3/</loc>
     <lastmod>2022-11-09T14:08:56+08:00</lastmod>
